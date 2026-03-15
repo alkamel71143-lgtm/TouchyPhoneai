@@ -1,0 +1,17 @@
+{
+  "name": "Touchy Phone",
+  "short_name": "Touchy Phone",
+  "description": "متجر إلكتروني لبيع الهواتف الذكية ومستلزماتها",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#f59e0b",
+  "icons": [
+    {
+      "src": "https://ais-pre-5auldmaywi5kwme4jxram7-118477637653.europe-west1.run.app/step-2-image.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any maskable"
+    }
+  ]
+}
